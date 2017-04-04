@@ -6,4 +6,6 @@ Just for KIX is a web-based gaming application intended to help parents curate t
 
 Check out the live page at the following link: [Just for KIX Live Application](https://linkoforigin.github.io/Just-for-KIX/)
 
-~ ZIP Source Code ~
+All the code is hosted on GitHub.
+1. First visit the main GitHub page: [Just for KIX GitHub Page](https://github.com/LinkofOrigin/Just-for-KIX)
+2. On the right, click the green "Clone or download" button, then click "Download ZIP"
