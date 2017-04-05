@@ -5,7 +5,7 @@ Just for KIX is a web-based gaming application intended to help parents curate t
 ## Description
 For a short description of the current state of the application, see the following page: [Description Wiki Page](https://github.com/LinkofOrigin/Just-for-KIX/wiki/Description)
 
-## See in in action!
+## See it in action!
 Check out the live page at the following link: [Just for KIX Live Application](https://linkoforigin.github.io/Just-for-KIX/)
 
 ## Want the code?
