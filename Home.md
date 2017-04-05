@@ -2,7 +2,7 @@ Welcome to the Just for KIX wiki!
 
 Just for KIX is a web-based gaming application intended to help parents curate their children's gaming experience. There are lots of games to play for all ages. If you only want your child to be able to play the simple games, you can build a game selection just for them.
 
-## Description
+## Current Status
 For a short description of the current state of the application, see the following page: [Description Wiki Page](https://github.com/LinkofOrigin/Just-for-KIX/wiki/Description)
 
 ## See it in action!
