@@ -10,5 +10,5 @@ Most of the functionality is there. At startup the user can select their appropr
 * Also need to generally clean up the interface to look a little nicer. Once we get rid of placeholders this will be easier
 
 ## How to run/execute
-Just check out our live application page using GitHub Pages: [Just for KIX Live Application](https://linkoforigin.github.io/Just-for-KIX/)
+Just check out our live application page using GitHub Pages: [Just for KIX Live Application](https://linkoforigin.github.io/Just-for-KIX/)  
 To login, use "user" and "pass" as the Username and Password respectively.
